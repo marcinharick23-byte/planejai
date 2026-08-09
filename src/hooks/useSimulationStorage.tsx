@@ -5,11 +5,11 @@ const LOCAL_STORAGE_KEY = 'simulation-data';
 export const useSimulationStorage = () => {
   const saveFormData = (formData: SimulationFormData) => {
     const id = crypto.randomUUID();
-    const record: SimulationRecord = { 
-      ...formData, 
+    const record: SimulationRecord = {
+      ...formData,
       id,
       createdAt: new Date().toISOString(),
-      chatHistory: []
+      chatHistory: [],
     };
 
     const storage = localStorage.getItem(LOCAL_STORAGE_KEY);

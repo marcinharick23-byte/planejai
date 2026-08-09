@@ -16,9 +16,11 @@ export function SimulationResultsPage() {
 
   if (!data) {
     return (
-      <main className="max-w-4xl mx-auto px-4 py-20 text-center">
-        <h2 className="text-xl font-bold text-foreground">Simulação não encontrada.</h2>
-        <p className="text-muted-foreground mt-2">Os dados solicitados não existem ou foram excluídos.</p>
+      <main className='mx-auto max-w-4xl px-4 py-20 text-center'>
+        <h2 className='text-foreground text-xl font-bold'>Simulação não encontrada.</h2>
+        <p className='text-muted-foreground mt-2'>
+          Os dados solicitados não existem ou foram excluídos.
+        </p>
       </main>
     );
   }
@@ -26,61 +28,61 @@ export function SimulationResultsPage() {
   const monthlySavings = calcMonthlySavings(data);
 
   return (
-    <main className="max-w-7xl mx-auto px-4 py-10 sm:py-14">
+    <main className='mx-auto max-w-7xl px-4 py-10 sm:py-14'>
       <PageHero
-        title="Resultado da sua simulação"
-        subtitle="Com base no seu perfil financeiro e objetivos."
+        title='Resultado da sua simulação'
+        subtitle='Com base no seu perfil financeiro e objetivos.'
       />
-      
+
       {/* Cards de Resumo */}
-      <div className="mb-8 grid grid-cols-1 gap-4 lg:grid-cols-3">
-        <Card icon={Goal} label="Custo da Meta" value={data.goalAmount} subtitle={data.goalName} />
+      <div className='mb-8 grid grid-cols-1 gap-4 lg:grid-cols-3'>
+        <Card icon={Goal} label='Custo da Meta' value={data.goalAmount} subtitle={data.goalName} />
         <Card
           icon={CalendarClock}
-          label="Prazo"
+          label='Prazo'
           value={`${data.goalDeadline} meses`}
-          subtitle="Prazo para atingir a meta"
+          subtitle='Prazo para atingir a meta'
         />
         <Card
-          variant="primary"
+          variant='primary'
           icon={PiggyBank}
-          label="Economia mensal"
+          label='Economia mensal'
           value={`R$ ${monthlySavings.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`}
-          subtitle="Economia mensal necessária"
+          subtitle='Economia mensal necessária'
         />
       </div>
 
       {/* Seção de Gráficos Recharts */}
-      <section className="mb-8">
-        <h2 className="text-lg font-bold text-foreground mb-4">Análise Gráfica do Planejamento</h2>
+      <section className='mb-8'>
+        <h2 className='text-foreground mb-4 text-lg font-bold'>Análise Gráfica do Planejamento</h2>
         <FinancialCharts simulation={data} />
       </section>
 
       {/* Diagnóstico de IA & Orçamento & Chat */}
-      <div className="grid gap-6 lg:grid-cols-3">
-        <div className="lg:col-span-2 flex flex-col gap-6">
+      <div className='grid gap-6 lg:grid-cols-3'>
+        <div className='flex flex-col gap-6 lg:col-span-2'>
           <AIInsightsCard simulationId={data.id} />
           <AIChat simulation={data} />
         </div>
-        
-        <div className="flex flex-col gap-6">
+
+        <div className='flex flex-col gap-6'>
           <Card
             icon={Wallet}
-            label="Renda mensal"
+            label='Renda mensal'
             value={data.income}
-            subtitle="Renda total bruta por mês"
+            subtitle='Renda total bruta por mês'
           />
           <Card
             icon={CreditCardIcon}
-            label="Custos Fixos de Vida"
+            label='Custos Fixos de Vida'
             value={data.expenses}
-            subtitle="Gastos essenciais por mês"
+            subtitle='Gastos essenciais por mês'
           />
           <Card
             icon={Landmark}
-            label="Dívidas / Parcelas"
+            label='Dívidas / Parcelas'
             value={data.debts}
-            subtitle="Valor comprometido em parcelas/depósito"
+            subtitle='Valor comprometido em parcelas/depósito'
           />
         </div>
       </div>

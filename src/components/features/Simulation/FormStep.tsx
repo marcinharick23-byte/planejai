@@ -17,9 +17,9 @@ export interface FormStepProps {
 }
 
 interface ActionsButtonsProps {
-  onBack: () => void
-  onNext: (value: string) => void
-  hideBackButton?: boolean
+  onBack: () => void;
+  onNext: (value: string) => void;
+  hideBackButton?: boolean;
 }
 
 export function FormStep({
@@ -38,10 +38,10 @@ export function FormStep({
     e.preventDefault();
 
     if (!inputValue) {
-      return
+      return;
     }
 
-    onNext(inputValue)
+    onNext(inputValue);
   };
 
   return (

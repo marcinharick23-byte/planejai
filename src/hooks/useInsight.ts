@@ -25,9 +25,7 @@ export const useInsight = (id: string) => {
 
   const fetchInsight = useCallback(
     async (simulationId: string) => {
-      console.log('fetchInsight', simulationId);
       const simulation = getFormData(simulationId);
-      console.log(simulation);
 
       if (!simulation) {
         setError('Simulação não encontrada.');
@@ -60,7 +58,6 @@ export const useInsight = (id: string) => {
   );
 
   useEffect(() => {
-
     if (insight || isLoading || error || isRequestPending.current) {
       return;
     }

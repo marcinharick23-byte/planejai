@@ -52,7 +52,7 @@ export const getInsight = async (prompt: string) => {
 export const sendMessageToAI = async (
   simulation: Omit<SimulationRecord, 'chatHistory'>,
   history: { sender: 'user' | 'assistant'; text: string }[],
-  newMessage: string
+  newMessage: string,
 ): Promise<string> => {
   const chatContext = history
     .map((msg) => `${msg.sender === 'user' ? 'Usuário' : 'IA'}: ${msg.text}`)
@@ -79,4 +79,3 @@ Por favor, responda à pergunta do usuário de forma útil e direta com base nes
   const response = await callGeminiAPI(prompt);
   return response.candidates[0].content.parts[0].text.trim();
 };
-

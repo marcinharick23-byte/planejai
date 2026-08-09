@@ -85,19 +85,22 @@ export function Content({ insight }: ContentProps) {
       </section>
 
       {insight.actionPlan && insight.actionPlan.length > 0 && (
-        <section className="mt-5 p-4 bg-primary/5 rounded-xl border border-primary/10">
-          <h3 className="text-primary mb-3 text-sm font-bold flex items-center gap-1.5">
+        <section className='bg-primary/5 border-primary/10 mt-5 rounded-xl border p-4'>
+          <h3 className='text-primary mb-3 flex items-center gap-1.5 text-sm font-bold'>
             📋 Plano de Ação Recomendado
           </h3>
-          <ul className="space-y-2">
+          <ul className='space-y-2'>
             {insight.actionPlan.map((step, idx) => (
-              <li key={idx} className="flex items-start gap-2 text-sm text-foreground">
-                <input 
-                  type="checkbox" 
+              <li key={idx} className='text-foreground flex items-start gap-2 text-sm'>
+                <input
+                  type='checkbox'
                   id={`step-${idx}`}
-                  className="mt-1 accent-primary rounded border-border w-4 h-4 cursor-pointer" 
+                  className='accent-primary border-border mt-1 h-4 w-4 cursor-pointer rounded'
                 />
-                <label htmlFor={`step-${idx}`} className="cursor-pointer select-none leading-relaxed">
+                <label
+                  htmlFor={`step-${idx}`}
+                  className='cursor-pointer select-none leading-relaxed'
+                >
                   {step}
                 </label>
               </li>
