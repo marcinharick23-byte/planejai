@@ -1,105 +1,164 @@
-# 💰 Planej.ai – Educador Financeiro Inteligente
+# 💰 Planej.ai — Educador Financeiro Inteligente
 
-O **Planej.ai** é uma aplicação web desenvolvida em **React + TypeScript** que atua como um educador financeiro inteligente.
+> Uma aplicação web que utiliza Inteligência Artificial Generativa para ajudar usuários a analisar sua situação financeira, planejar metas e tomar decisões mais conscientes sobre seu dinheiro.
 
-A aplicação permite que o usuário simule sua situação financeira, informe uma meta, receba uma análise personalizada utilizando **IA Generativa (Google Gemini)** e acompanhe informações que auxiliam na tomada de decisões para alcançar seus objetivos financeiros.
+🌐 **Demo:** https://planejai-plum.vercel.app/  
+💻 **GitHub:** https://github.com/marcinharick23-byte/planejai
 
-O projeto foi desenvolvido a partir do desafio **"Desenvolvendo Seu Educador Financeiro Inteligente com React e IA Generativa"** da **DIO** e posteriormente evoluído com novas funcionalidades para se tornar uma aplicação mais completa e adequada para portfólio.
+---
+
+## 📌 Sobre o projeto
+
+O **Planej.ai** é uma aplicação web desenvolvida com **React + TypeScript** que funciona como um educador financeiro inteligente.
+
+A aplicação permite que o usuário informe sua renda, despesas, dívidas e uma meta financeira. A partir desses dados, o sistema calcula indicadores financeiros e utiliza a **API do Google Gemini** para gerar uma análise personalizada.
+
+Além da análise inicial, o projeto foi evoluído para oferecer uma experiência mais completa, incluindo:
+
+- Dashboard financeiro.
+- Gráficos interativos.
+- Histórico de simulações.
+- Busca e filtros.
+- Plano de ação personalizado.
+- Chat contextual com Inteligência Artificial.
+- Persistência das simulações no LocalStorage.
+- Tema claro e escuro.
+
+O projeto foi desenvolvido originalmente a partir do desafio:
+
+**"Desenvolvendo Seu Educador Financeiro Inteligente com React e IA Generativa"**, da DIO.
+
+A aplicação foi posteriormente expandida com funcionalidades próprias para transformar o projeto em uma experiência mais completa e adequada para portfólio.
 
 ---
 
 ## ✨ Funcionalidades
 
-Atualmente, o Planej.ai permite:
+### 💰 Simulação financeira
 
-- 💰 Simular renda, despesas e dívidas mensais.
-- 🎯 Definir uma meta financeira personalizada.
-- 📅 Informar o prazo desejado para atingir a meta.
-- 🤖 Gerar uma análise financeira utilizando IA Generativa com Google Gemini.
-- 📊 Exibir um diagnóstico personalizado sobre a viabilidade da meta.
-- 💡 Apresentar sugestões financeiras geradas pela IA.
-- 💼 Exibir recomendações relacionadas a renda extra e investimentos.
-- 📈 Visualizar dados financeiros por meio de gráficos interativos.
-- 📊 Exibir indicadores e estatísticas das simulações.
-- 🗂️ Armazenar as simulações utilizando LocalStorage.
-- 📚 Consultar o histórico de simulações.
-- 🔎 Pesquisar e filtrar simulações no histórico.
-- 🗑️ Excluir simulações armazenadas.
-- 💬 Interagir com o educador financeiro por meio de um chat contextual.
-- 🌙 Alternar entre tema claro e escuro.
-- ⏳ Utilizar estados de carregamento para melhorar a experiência durante as análises.
-
----
-
-## 📊 Dashboard Financeiro
-
-O projeto foi além do protótipo inicial e passou a contar com uma área de visualização financeira.
-
-O dashboard permite transformar os dados da simulação em informações mais fáceis de interpretar, utilizando indicadores e gráficos para apresentar diferentes aspectos da situação financeira.
-
-Entre as visualizações estão:
-
-- Distribuição financeira.
-- Comparação entre valores planejados e projetados.
-- Evolução da economia ao longo do período.
-- Indicadores gerais das simulações.
-- Status de viabilidade das metas.
-
-Os gráficos são desenvolvidos utilizando **Recharts**.
-
----
-
-## 🤖 Inteligência Artificial
-
-A integração com a **Google Gemini API** permite que o Planej.ai analise os dados informados pelo usuário e gere uma resposta personalizada.
-
-A IA considera informações como:
+O usuário pode informar:
 
 - Renda mensal.
+- Custos fixos.
+- Dívidas e parcelas.
+- Objetivo financeiro.
+- Valor da meta.
+- Prazo para alcançar a meta.
+
+A aplicação utiliza esses dados para analisar a viabilidade do planejamento.
+
+---
+
+### 🤖 Análise financeira com IA
+
+Após a simulação, o Planej.ai utiliza o **Google Gemini** para gerar uma análise personalizada contendo:
+
+- 🎯 Viabilidade da meta.
+- 💰 Diagnóstico financeiro.
+- 📋 Sugestões práticas.
+- 💡 Estratégias para aumentar a renda.
+- 🏦 Sugestões de investimento.
+- 📋 Plano de ação recomendado.
+- 🚀 Mensagem final personalizada.
+
+A IA recebe os dados da simulação e produz recomendações contextualizadas de acordo com o perfil financeiro informado.
+
+---
+
+### 📊 Dashboard financeiro
+
+A página de resultados apresenta indicadores e visualizações para facilitar a compreensão da situação financeira.
+
+O dashboard permite visualizar de forma mais clara:
+
+- Distribuição da renda.
 - Despesas.
 - Dívidas.
+- Valor disponível.
 - Meta financeira.
-- Prazo para atingir a meta.
-- Capacidade mensal de economia.
-
-A partir dessas informações, o sistema apresenta um diagnóstico sobre a situação financeira e sugestões que podem ajudar o usuário a tomar decisões mais conscientes.
-
-Além da análise inicial, o projeto também possui uma experiência de interação com o educador financeiro por meio de um **chat contextual**, permitindo continuar a conversa sobre a simulação realizada.
+- Projeção de acúmulo.
 
 ---
 
-## 🗂️ Histórico de Simulações
+### 📈 Gráficos interativos
 
-O Planej.ai possui uma área dedicada ao histórico das simulações realizadas.
+Foram implementados gráficos utilizando **Recharts**:
 
-Nela, o usuário pode:
+- Distribuição orçamentária.
+- Meta versus valor projetado.
+- Evolução do acúmulo ao longo dos meses.
 
-- Visualizar as simulações anteriores.
-- Consultar informações resumidas de cada simulação.
-- Pesquisar registros.
-- Filtrar resultados.
-- Identificar o status de cada planejamento.
-- Acessar os detalhes de uma simulação.
-- Excluir registros que não deseja mais manter.
-
-Os dados são armazenados localmente utilizando **LocalStorage**, permitindo preservar as informações mesmo após o fechamento ou atualização da aplicação.
+Os gráficos transformam os dados financeiros em informações visuais mais fáceis de interpretar.
 
 ---
 
-## 🚧 Próximas melhorias
+### 💬 Chat com Educador Financeiro
 
-O projeto continua em evolução e algumas melhorias planejadas para a versão final incluem:
+O usuário pode continuar a conversa com a IA depois de receber sua análise.
 
-- Refinamento da experiência de conversação com a IA.
-- Evolução do plano de ação financeiro personalizado.
-- Melhorias de acessibilidade.
-- Refinamentos de responsividade.
-- Melhorias de feedback visual e microinterações.
-- Animações e transições adicionais.
-- Testes e refinamentos finais.
-- Deploy da aplicação.
-- Documentação visual com screenshots e GIFs.
-- Finalização da documentação do projeto.
+É possível fazer perguntas como:
+
+- "Como posso aumentar minha economia mensal?"
+- "Onde posso cortar gastos?"
+- "Como conseguir renda extra?"
+- "O prazo da minha meta é realista?"
+
+O chat utiliza o contexto da simulação para fornecer respostas relacionadas ao planejamento financeiro apresentado.
+
+Também foram implementados:
+
+- Estado de carregamento.
+- Exibição das respostas da IA.
+- Histórico da conversa.
+- Interface de interação contínua.
+
+---
+
+### 📋 Plano de ação
+
+A aplicação transforma as recomendações da IA em ações práticas.
+
+O usuário pode visualizar tarefas relacionadas ao seu planejamento, como:
+
+- Configurar uma aplicação automática.
+- Antecipar o pagamento de uma dívida.
+- Iniciar uma aplicação financeira.
+
+As ações podem ser selecionadas diretamente na interface.
+
+---
+
+### 🗂️ Histórico de simulações
+
+Todas as simulações são armazenadas localmente e podem ser consultadas posteriormente.
+
+O histórico possui:
+
+- Lista de simulações.
+- Indicadores estatísticos.
+- Busca.
+- Filtros.
+- Visualização de detalhes.
+- Exclusão de simulações.
+
+---
+
+### 💾 Persistência de dados
+
+As informações das simulações e dados relacionados são armazenados utilizando **LocalStorage**.
+
+Isso permite que os dados permaneçam disponíveis mesmo após atualizar a página.
+
+---
+
+### 🌙 Tema claro e escuro
+
+A aplicação possui suporte a:
+
+- ☀️ Tema claro.
+- 🌙 Tema escuro.
+
+A preferência do usuário é persistida no navegador.
 
 ---
 
@@ -107,44 +166,55 @@ O projeto continua em evolução e algumas melhorias planejadas para a versão f
 
 ### Front-end
 
-- **React**
-- **TypeScript**
-- **Vite**
-- **Tailwind CSS**
-- **React Router**
-- **Lucide React**
-
-### Dados e integração
-
-- **Google Gemini API**
-- **LocalStorage**
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- Lucide React
 
 ### Visualização de dados
 
-- **Recharts**
+- Recharts
+
+### Inteligência Artificial
+
+- Google Gemini API
+- Engenharia de Prompt
+
+### Persistência
+
+- LocalStorage
 
 ### Qualidade e desenvolvimento
 
-- **ESLint**
-- **Prettier**
-- **Git**
-- **GitHub**
+- ESLint
+- Prettier
+- pnpm
+- Git
+- GitHub
+- Vercel
 
 ---
 
-## 📁 Estrutura do projeto
+## 🧩 Arquitetura do projeto
+
+O projeto foi organizado buscando separar responsabilidades entre componentes, páginas, hooks, serviços, contexto e utilitários.
 
 ```text
 src/
 ├── assets/
 ├── components/
-│   ├── chat/
 │   ├── charts/
+│   ├── chat/
 │   ├── dashboard/
+│   ├── features/
 │   ├── history/
+│   ├── layout/
 │   ├── shared/
 │   └── ui/
 ├── context/
+│   └── theme/
 ├── data/
 ├── hooks/
 ├── pages/
@@ -154,187 +224,174 @@ src/
 └── router.tsx
 ```
 
-A estrutura foi organizada buscando separar responsabilidades e facilitar a manutenção e evolução da aplicação.
+🔄 Fluxo da aplicação
 
----
+O fluxo principal do Planej.ai pode ser representado da seguinte forma:
 
-## 🔄 Fluxo da aplicação
+Usuário
+│
+▼
+Nova Simulação
+│
+├── Renda
+├── Despesas
+├── Dívidas
+├── Meta
+└── Prazo
+│
+▼
+Análise Financeira
+│
+├── Cálculos financeiros
+└── Google Gemini
+│
+▼
+Resultado
+│
+├── Indicadores
+├── Dashboard
+├── Gráficos
+├── Diagnóstico
+├── Sugestões
+└── Plano de Ação
+│
+▼
+Chat com IA
+│
+▼
+Histórico
+│
+└── LocalStorage
 
-O fluxo principal do Planej.ai funciona da seguinte forma:
+🚀 Como executar o projeto localmente
 
-```text
-                    ┌─────────────────────┐
-                    │   Nova Simulação    │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │ Dados financeiros   │
-                    │ + Meta + Prazo      │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │    Google Gemini    │
-                    │    Análise com IA   │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │ Resultado da        │
-                    │ Simulação           │
-                    └──────────┬──────────┘
-                               │
-                  ┌────────────┴────────────┐
-                  ▼                         ▼
-        ┌─────────────────┐       ┌─────────────────┐
-        │ Gráficos e      │       │ Chat com        │
-        │ indicadores     │       │ Educador IA     │
-        └─────────────────┘       └─────────────────┘
-                  │
-                  ▼
-        ┌─────────────────────────┐
-        │ Histórico de            │
-        │ Simulações              │
-        └─────────────────────────┘
-```
+1. Clone o repositório
+   git clone https://github.com/marcinharick23-byte/planejai
 
----
+2. Acesse a pasta
+   cd planejai
 
-## 🚀 Como executar o projeto
+3. Instale as dependências
+   pnpm install
 
-### 1. Clone o repositório
+4. Configure a variável de ambiente
+   Crie um arquivo .env na raiz do projeto:
+   VITE_GEMINI_API_KEY=SUA_CHAVE_DA_API
 
-```bash
-git clone https://github.com/marcinharick23-byte/planejai.git
-```
+5. Execute o projeto
+   pnpm dev
 
-### 2. Acesse a pasta do projeto
+🏗️ Build de produção
 
-```bash
-cd planejai
-```
-
-### 3. Instale as dependências
-
-```bash
-pnpm install
-```
-
-### 4. Configure a variável de ambiente
-
-Crie um arquivo `.env` na raiz do projeto:
-
-```env
-VITE_GEMINI_API_KEY=SUA_CHAVE_DA_API
-```
-
-> **Importante:** nunca compartilhe sua chave da API publicamente e não faça commit do arquivo `.env`.
-
-### 5. Execute o projeto em ambiente de desenvolvimento
-
-```bash
-pnpm dev
-```
-
-Após iniciar o servidor, acesse a aplicação pelo endereço informado pelo Vite no terminal.
-
-### 6. Gere a versão de produção
-
-```bash
+Para gerar a versão de produção:
 pnpm build
-```
+O projeto utiliza:
+tsc -b && vite build
+A versão final da aplicação é gerada na pasta:
+dist/
 
----
+🌐 Deploy
 
-## 📌 Objetivo do projeto
+A aplicação está publicada utilizando Vercel.
 
-O principal objetivo do Planej.ai é demonstrar como **React, TypeScript e Inteligência Artificial Generativa** podem ser utilizados em conjunto para criar uma aplicação web capaz de oferecer uma experiência mais personalizada ao usuário.
+O deploy é realizado a partir do repositório GitHub e utiliza as seguintes configurações:
+Framework: Vite
+Build Command: pnpm build
+Output Directory: dist
+Install Command: pnpm install
 
-O projeto também busca demonstrar conhecimentos de desenvolvimento Front-end, como:
+Aplicação online
 
-- Componentização.
-- Organização de arquitetura.
-- Gerenciamento de estado.
-- Hooks customizados.
-- Tipagem com TypeScript.
-- Integração com APIs.
-- Persistência de dados.
-- Visualização de informações.
-- Responsividade.
-- UX/UI.
-- Boas práticas de desenvolvimento.
+Planej.ai — Educador Financeiro Inteligente
 
-Mais do que reproduzir o desafio proposto pela DIO, a aplicação foi evoluída com novas funcionalidades para explorar possibilidades de um produto mais completo.
+https://planejai-plum.vercel.app/
 
----
+🎯 Objetivo do projeto
 
-## 📚 Aprendizados
+O objetivo do Planej.ai é demonstrar como tecnologias modernas de Front-end podem ser utilizadas junto à Inteligência Artificial Generativa para criar uma experiência financeira mais personalizada.
 
-Durante o desenvolvimento do Planej.ai, foram praticados diversos conceitos importantes para o desenvolvimento Front-end moderno.
+Além de cumprir a proposta inicial do desafio da DIO, o projeto foi evoluído para explorar conceitos importantes do desenvolvimento Front-end, como:
 
-Entre eles:
+Componentização.
+Organização de arquitetura.
+Hooks customizados.
+Gerenciamento de estado.
+Context API.
+Tipagem com TypeScript.
+Consumo de APIs.
+Engenharia de Prompt.
+Persistência de dados.
+Visualização de dados.
+Experiência do usuário.
+Integração entre Front-end e Inteligência Artificial.
 
-- Desenvolvimento de interfaces com React.
-- Criação e reutilização de componentes.
-- Desenvolvimento de hooks customizados.
-- Utilização da Context API.
-- Tipagem e organização de dados com TypeScript.
-- Consumo e integração com APIs.
-- Integração de Inteligência Artificial Generativa.
-- Engenharia de Prompt.
-- Persistência de informações com LocalStorage.
-- Criação de gráficos utilizando Recharts.
-- Organização de projetos Front-end.
-- Desenvolvimento de interfaces responsivas.
-- Aplicação de conceitos de UX/UI.
-- Utilização de Git e GitHub para versionamento.
-- Tratamento de estados de carregamento e feedback para o usuário.
+📚 Principais aprendizados
 
----
+Durante o desenvolvimento do Planej.ai, foram praticados conceitos como:
 
-## 🔮 Evolução do projeto
-
-O Planej.ai começou como uma implementação baseada no projeto proposto pela DIO e foi sendo expandido durante o desenvolvimento.
-
-A evolução buscou transformar uma aplicação inicialmente focada na simulação financeira em uma experiência mais completa, adicionando:
-
-```text
-Protótipo inicial
-       ↓
-Simulação financeira
-       ↓
+React e TypeScript
+Componentização.
+Props e interfaces.
+Hooks.
+Hooks customizados.
+Context API.
+Tipagem de dados.
+Organização de componentes.
 Integração com IA
-       ↓
-Histórico de simulações
-       ↓
-Dashboard financeiro
-       ↓
-Gráficos e indicadores
-       ↓
-Chat contextual com IA
-       ↓
-Refinamentos de UX/UI
-```
+Consumo da API do Google Gemini.
+Construção de prompts.
+Estruturação de respostas da IA.
+Tratamento de estados de carregamento e erro.
+Criação de um chat contextual.
+Dados e visualização
+Persistência com LocalStorage.
+Criação de dashboards.
+Gráficos com Recharts.
+Transformação de dados financeiros em informações visuais.
+UX/UI
+Tema claro e escuro.
+Estados de carregamento.
+Feedback visual.
+Interface responsiva.
+Organização das informações.
+Fluxo de navegação entre simulação, resultado e histórico.
+Desenvolvimento
+Git e GitHub.
+Organização de commits.
+Build de produção.
+Deploy utilizando Vercel.
+Configuração de variáveis de ambiente.
 
-Essa evolução faz parte da proposta do projeto como **peça de portfólio**, demonstrando não apenas a implementação de uma solução, mas também a capacidade de identificar oportunidades de melhoria e expandir uma aplicação existente.
+🔮 Possíveis evoluções futuras
 
----
+O projeto atualmente está funcional e publicado em produção.
 
-## 👩‍💻 Desenvolvido por
+Algumas ideias que podem ser exploradas futuramente:
 
-**Márcia Cristina dos Santos**
+Autenticação de usuários.
+Backend próprio.
+Banco de dados.
+Sincronização das simulações entre dispositivos.
+Metas financeiras recorrentes.
+Acompanhamento de progresso real.
+Notificações financeiras.
+Relatórios em PDF.
+Melhorias na segurança da integração com a API de IA.
+Novos indicadores financeiros.
 
-🔗 **GitHub:**
-https://github.com/marcinharick23-byte
+👩‍💻 Desenvolvido por
+Márcia Cristina dos Santos
 
-🔗 **LinkedIn:**
-https://www.linkedin.com/in/marcia-cristina31/
+Desenvolvedora Front-end em transição de carreira, com experiência anterior em Marketing Digital e Design Gráfico.
 
----
+O Planej.ai faz parte da minha jornada de aprendizado em desenvolvimento Front-end e representa a aplicação prática de conceitos de React, TypeScript, APIs, Inteligência Artificial e UX/UI.
 
-## 📄 Licença
+🔗 Contato
 
-Projeto desenvolvido para fins de **estudo, aprendizado e portfólio**.
+GitHub: https://github.com/marcinharick23-byte
 
-A aplicação foi desenvolvida a partir do desafio proposto pela **DIO**, com modificações, melhorias e novas funcionalidades implementadas durante o processo de desenvolvimento.
+LinkedIn: https://www.linkedin.com/in/marcia-cristina31/
+
+📄 Licença
+
+Projeto desenvolvido para fins de estudo, aprendizado e portfólio.
