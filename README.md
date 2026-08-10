@@ -7,6 +7,10 @@
 
 ---
 
+## 🎬 Demonstração
+
+[🎥 Assistir à demonstração](./public/planejai-demo.mp4)
+
 ## 📌 Sobre o projeto
 
 O **Planej.ai** é uma aplicação web desenvolvida com **React + TypeScript** que funciona como um educador financeiro inteligente.
@@ -29,6 +33,24 @@ O projeto foi desenvolvido originalmente a partir do desafio:
 **"Desenvolvendo Seu Educador Financeiro Inteligente com React e IA Generativa"**, da DIO.
 
 A aplicação foi posteriormente expandida com funcionalidades próprias para transformar o projeto em uma experiência mais completa e adequada para portfólio.
+
+## 📸 Screenshots
+
+### Tela inicial
+
+![Tela inicial do Planej.ai](./public/screenshots/home.png)
+
+### Resultado da simulação
+
+![Resultado da simulação](./public/screenshots/resultado.png)
+
+### Histórico de simulações
+
+![Histórico de simulações](./public/screenshots/historico.png)
+
+### Chat com o Educador Financeiro
+
+![Chat com o Educador Financeiro](./public/screenshots/chat.png)
 
 ---
 
