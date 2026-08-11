@@ -297,25 +297,23 @@ Histórico
    pnpm install
 
 4. Configure a variável de ambiente
-   Crie um arquivo .env na raiz do projeto:
-   ### 🔐 Segurança da chave da API
 
-A chave da API do Google Gemini é utilizada por meio de uma variável de ambiente e **não deve ser incluída diretamente no código-fonte nem versionada no GitHub**.
+Crie um arquivo .env na raiz do projeto e adicione sua chave da API do Google Gemini:
 
-Crie o arquivo `.env` localmente e adicione sua chave:
-
-````env
 VITE_GEMINI_API_KEY=SUA_CHAVE_DA_API
+🔐 Segurança da chave da API
+
+A chave da API do Google Gemini é utilizada por meio de uma variável de ambiente e não deve ser incluída diretamente no código-fonte nem versionada no GitHub.
 
 ⚠️ Importante: nunca compartilhe sua chave da API publicamente ou a inclua em commits do Git.
-```md
-Em produção, a variável `VITE_GEMINI_API_KEY` é configurada nas **Environment Variables da Vercel**, mantendo a chave fora do repositório.
-Desenvolvimento local
-→ .env
-Produção
-→ Environment Variables da Vercel
-GitHub
-→ nunca recebe a chave.
+
+No ambiente de desenvolvimento, a chave é armazenada localmente no arquivo .env.
+
+Em produção, a variável VITE_GEMINI_API_KEY é configurada nas Environment Variables da Vercel, mantendo a chave fora do repositório.
+
+Desenvolvimento local: .env
+Produção: Environment Variables da Vercel
+GitHub: nunca recebe a chave
 
 5. Execute o projeto
    pnpm dev
@@ -435,4 +433,7 @@ LinkedIn: https://www.linkedin.com/in/marcia-cristina31/
 📄 Licença
 
 Projeto desenvolvido para fins de estudo, aprendizado e portfólio.
-````
+
+```
+
+```
