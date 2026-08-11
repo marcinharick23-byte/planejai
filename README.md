@@ -246,44 +246,44 @@ src/
 └── router.tsx
 ```
 
-🔄 Fluxo da aplicação
+### 🔄 Fluxo da aplicação
 
-O fluxo principal do Planej.ai pode ser representado da seguinte forma:
-
+```text
 Usuário
-│
-▼
+   │
+   ▼
 Nova Simulação
-│
-├── Renda
-├── Despesas
-├── Dívidas
-├── Meta
-└── Prazo
-│
-▼
+   │
+   ├── Renda
+   ├── Despesas
+   ├── Dívidas
+   ├── Meta
+   └── Prazo
+   │
+   ▼
 Análise Financeira
-│
-├── Cálculos financeiros
-└── Google Gemini
-│
-▼
+   │
+   ├── Cálculos financeiros
+   └── Google Gemini
+   │
+   ▼
 Resultado
-│
-├── Indicadores
-├── Dashboard
-├── Gráficos
-├── Diagnóstico
-├── Sugestões
-└── Plano de Ação
-│
-▼
+   │
+   ├── Indicadores
+   ├── Dashboard
+   ├── Gráficos
+   ├── Diagnóstico
+   ├── Sugestões
+   └── Plano de Ação
+   │
+   ▼
 Chat com IA
-│
-▼
+   │
+   ▼
 Histórico
-│
-└── LocalStorage
+   │
+   └── LocalStorage
+```
 
 🚀 Como executar o projeto localmente
 
@@ -298,7 +298,24 @@ Histórico
 
 4. Configure a variável de ambiente
    Crie um arquivo .env na raiz do projeto:
-   VITE_GEMINI_API_KEY=SUA_CHAVE_DA_API
+   ### 🔐 Segurança da chave da API
+
+A chave da API do Google Gemini é utilizada por meio de uma variável de ambiente e **não deve ser incluída diretamente no código-fonte nem versionada no GitHub**.
+
+Crie o arquivo `.env` localmente e adicione sua chave:
+
+````env
+VITE_GEMINI_API_KEY=SUA_CHAVE_DA_API
+
+⚠️ Importante: nunca compartilhe sua chave da API publicamente ou a inclua em commits do Git.
+```md
+Em produção, a variável `VITE_GEMINI_API_KEY` é configurada nas **Environment Variables da Vercel**, mantendo a chave fora do repositório.
+Desenvolvimento local
+→ .env
+Produção
+→ Environment Variables da Vercel
+GitHub
+→ nunca recebe a chave.
 
 5. Execute o projeto
    pnpm dev
@@ -400,6 +417,7 @@ Notificações financeiras.
 Relatórios em PDF.
 Melhorias na segurança da integração com a API de IA.
 Novos indicadores financeiros.
+Migrar a integração com a API do Gemini para um backend ou função serverless, evitando expor a chave da API no bundle do Front-end.
 
 👩‍💻 Desenvolvido por
 Márcia Cristina dos Santos
@@ -417,3 +435,4 @@ LinkedIn: https://www.linkedin.com/in/marcia-cristina31/
 📄 Licença
 
 Projeto desenvolvido para fins de estudo, aprendizado e portfólio.
+````
